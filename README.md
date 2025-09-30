@@ -1,2 +1,2 @@
-# visuallization_2
+# visualization_2
 Week 5, Sep. 30. Second class for virsuallization.
